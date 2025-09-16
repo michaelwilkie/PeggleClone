@@ -1,0 +1,33 @@
+{
+    "level_name": "Cat Cones",
+    "level_image_path": "images/assets/level_cat_cones/CatCone.png",
+    "level_music_path": "sound/music/PeggleClone - Cat Cone.mp3",
+    "level_id": 1,
+    "peg_list": [
+        { "peg_type": 1, "x": 216, "y": 190 },
+        { "peg_type": 1, "x": 295, "y": 223 },
+        { "peg_type": 1, "x": 408, "y": 374 },
+        { "peg_type": 1, "x": 364, "y": 392 },
+        { "peg_type": 1, "x": 220, "y": 290 },
+        { "peg_type": 1, "x": 620, "y": 207 },
+        { "peg_type": 1, "x": 692, "y": 392 },
+        { "peg_type": 1, "x": 673, "y": 266 },
+        { "peg_type": 1, "x": 714, "y": 178 },
+        { "peg_type": 1, "x": 406, "y": 280 },
+        { "peg_type": 1, "x": 435, "y": 487 },
+        { "peg_type": 1, "x": 319, "y": 460 },
+        { "peg_type": 1, "x": 339, "y": 442 },
+        { "peg_type": 1, "x": 165, "y": 390 },
+        { "peg_type": 1, "x": 545, "y": 433 },
+        { "peg_type": 1, "x": 342, "y": 651 },
+        { "peg_type": 1, "x": 393, "y": 630 },
+        { "peg_type": 1, "x": 400, "y": 400 },
+        { "peg_type": 1, "x": 250, "y": 700 },
+        { "peg_type": 1, "x": 100, "y": 400 },
+        { "peg_type": 1, "x": 100, "y": 660 },
+        { "peg_type": 1, "x": 200, "y": 650 },
+        { "peg_type": 1, "x": 300, "y": 620 },
+        { "peg_type": 1, "x": 400, "y": 600 }
+        
+    ]
+}
